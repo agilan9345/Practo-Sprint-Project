@@ -1,0 +1,487 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;login-with-valid-credintails",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Login with valid credintails",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1486433400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user on login page",
+            "match": {
+              "location": "step_definition\\login.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4599559400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "enter the login username and password",
+            "match": {
+              "location": "step_definition\\login.step.js:10"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 61497500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "user click on login button",
+            "match": {
+              "location": "step_definition\\login.step.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1458865200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "user able to see the successfull login message",
+            "match": {
+              "location": "step_definition\\login.step.js:26"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 141766700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 392120399
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 17,
+        "name": "Login with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1442160800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "user on login page",
+            "match": {
+              "location": "step_definition\\login.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3772659399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user enters \"student\" and \"wrongpass\"",
+            "match": {
+              "location": "step_definition\\login.step.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 76471400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user click on login button",
+            "match": {
+              "location": "step_definition\\login.step.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 70459399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "user should see error message \"Your password is invalid!\"",
+            "match": {
+              "location": "step_definition\\login.step.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6601399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 383533800
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 18,
+        "name": "Login with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1281255899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "user on login page",
+            "match": {
+              "location": "step_definition\\login.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2754905500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user enters \"wrongusr\" and \"Password123\"",
+            "match": {
+              "location": "step_definition\\login.step.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 75111099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user click on login button",
+            "match": {
+              "location": "step_definition\\login.step.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 63013699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "user should see error message \"Your username is invalid!\"",
+            "match": {
+              "location": "step_definition\\login.step.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6940800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 317267100
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 19,
+        "name": "Login with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1455486400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "user on login page",
+            "match": {
+              "location": "step_definition\\login.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4485945999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user enters \"\" and \"Password123\"",
+            "match": {
+              "location": "step_definition\\login.step.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 84429899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user click on login button",
+            "match": {
+              "location": "step_definition\\login.step.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 59633900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "user should see error message \"Your username is invalid!\"",
+            "match": {
+              "location": "step_definition\\login.step.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4887599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 342544799
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 20,
+        "name": "Login with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1464864699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "user on login page",
+            "match": {
+              "location": "step_definition\\login.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4916493700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user enters \"student\" and \"\"",
+            "match": {
+              "location": "step_definition\\login.step.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 68491200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user click on login button",
+            "match": {
+              "location": "step_definition\\login.step.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 53806000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "user should see error message \"Your password is invalid!\"",
+            "match": {
+              "location": "step_definition\\login.step.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5011500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 403215400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;login-with-invalid-credentials",
+        "keyword": "Scenario Outline",
+        "line": 21,
+        "name": "Login with invalid credentials",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1381485999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "user on login page",
+            "match": {
+              "location": "step_definition\\login.step.js:4"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4250298699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user enters \"\" and \"\"",
+            "match": {
+              "location": "step_definition\\login.step.js:15"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 63155900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 12,
+            "name": "user click on login button",
+            "match": {
+              "location": "step_definition\\login.step.js:22"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 73353699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "user should see error message \"Your username is invalid!\"",
+            "match": {
+              "location": "step_definition\\login.step.js:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4656000
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 323554899
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Functionality",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]

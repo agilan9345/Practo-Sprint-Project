@@ -1,0 +1,13 @@
+{
+  "default": {
+    "paths": ["features/**/*.feature"],
+    "require": [
+      "step_definition/**/*.js",
+      "support_files/**/*.js"
+    ],
+    "format": [
+      "progress",
+      "json:reports/cucumber-report.json"
+    ]
+  }
+}
